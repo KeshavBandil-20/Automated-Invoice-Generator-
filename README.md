@@ -1,4 +1,4 @@
-# Sales_Invoice_Generator-
+# Sales_Invoice_Generator
 Developed a sales invoice generator using Python and SQL.
 • Developed a fully integrated system for generating professional product sales invoices using Python and
 MySQL
